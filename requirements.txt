@@ -1,0 +1,4 @@
+google-genai
+requests
+dnspython
+pydantic
